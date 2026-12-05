@@ -17,8 +17,8 @@
    COLOUR deep evergreen ground, lamp yellow accent, apricot / sage / sand product panels
    TYPE Montserrat 800 display + Manrope text (both Cyrillic)
    LAYOUT laptop: title in the left wall space over the full-bleed scene; phone: title, then scene box, then shelf of products */
-:root{color-scheme:light dark;--bg:light-dark(#fffaf4,#121a15);--ink:light-dark(#16241c,#f3efe6);--soft:light-dark(#53625a,#b5c0b8);--green:#173528;--green2:#0f261c;--lamp:#ffcf5c;--apri:light-dark(#f8cdb2,#5a3626);--sage:light-dark(#d3e3c6,#2c3d2a);--sand:light-dark(#f2e1bd,#4a3d22);--card:light-dark(#fff,#1b2620);--line:light-dark(#e8dfd2,#2d3b33);--warn:light-dark(#fff0b8,#4a3c12);--warnInk:light-dark(#5e4800,#ffe18a)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#fffaf4;--ink:#16241c;--soft:#53625a;--green:#173528;--green2:#0f261c;--lamp:#ffcf5c;--apri:#f8cdb2;--sage:#d3e3c6;--sand:#f2e1bd;--card:#fff;--line:#e8dfd2;--warn:#fff0b8;--warnInk:#5e4800}
+
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0;font-weight:800}
@@ -78,8 +78,6 @@ nav .in{display:flex;align-items:center;gap:20px}
 .feat li::before{content:"";flex:none;width:22px;height:22px;margin-top:2px;border-radius:50%;background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath d='M6 11.5l3.2 3L16 8' stroke='%23ffcf5c' stroke-width='2.4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E")}
 .buy{display:flex;align-items:center;gap:14px 22px;flex-wrap:wrap;padding-top:20px;border-top:1px solid var(--line)}
 .buy .pr{font:800 34px Montserrat,sans-serif;white-space:nowrap;display:flex;align-items:center;gap:10px}
-:root:not([data-theme=light]) .btn.g{background:var(--lamp);color:var(--green2);border-color:var(--lamp)}
-@media(prefers-color-scheme:light){:root:not([data-theme=dark]) .btn.g{background:var(--green);color:#f3efe6;border-color:var(--green)}}
 /* bundle */
 .bundle{background:var(--green);color:#f3efe6}
 .bundle .in{display:grid;gap:40px;align-items:center}

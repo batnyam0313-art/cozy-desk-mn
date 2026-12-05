@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Cozy Desk MN: хөлийн гамак, гель суудлын дэвсгэр, ширээний зэн цэцэрлэг, бэлгийн багц. Улаанбаатарт хүргэлттэй.">
+</head>
+<body>
+<title>Cozy Desk MN</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE premium cozy shop, warm evening mood
+   IDEA a desk corner at night in Ulaanbaatar, lamp on, everything you sell in its place
+   PICTURE full-bleed night room scene: window with Bogd Khan mountain and stars, glowing lamp, products in use
+   COLOUR deep evergreen ground, lamp yellow accent, apricot / sage / sand product panels
+   TYPE Montserrat 800 display + Manrope text (both Cyrillic)
+   LAYOUT laptop: title in the left wall space over the full-bleed scene; phone: title, then scene box, then shelf of products */
+:root{color-scheme:light dark;--bg:light-dark(#fffaf4,#121a15);--ink:light-dark(#16241c,#f3efe6);--soft:light-dark(#53625a,#b5c0b8);--green:#173528;--green2:#0f261c;--lamp:#ffcf5c;--apri:light-dark(#f8cdb2,#5a3626);--sage:light-dark(#d3e3c6,#2c3d2a);--sand:light-dark(#f2e1bd,#4a3d22);--card:light-dark(#fff,#1b2620);--line:light-dark(#e8dfd2,#2d3b33);--warn:light-dark(#fff0b8,#4a3c12);--warnInk:light-dark(#5e4800,#ffe18a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0;font-weight:800}
+a{color:inherit}
+.in{max-width:1240px;margin:0 auto}
+.gut{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.band{padding-block:clamp(48px,7vw,104px)}
+html[lang=en] .mn{display:none}html[lang=mn] .en{display:none}
+.guess{display:inline-block;background:var(--warn);color:var(--warnInk);border-radius:6px;padding:0 7px;font:700 12px/1.7 Manrope,sans-serif;white-space:nowrap;vertical-align:middle;letter-spacing:0}
+/* nav */
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:color-mix(in srgb,var(--green2) 92%,transparent);backdrop-filter:blur(10px);color:#f3efe6;padding-block:12px}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--green2);z-index:11}
+nav .in{display:flex;align-items:center;gap:20px}
+.logo{font:800 17px Montserrat,sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px;margin-right:auto;white-space:nowrap}
+.logo svg{width:32px;height:32px}
+.links{display:flex;gap:22px}
+.links a{text-decoration:none;font-weight:700;opacity:.8}
+.links a:hover{opacity:1;color:var(--lamp)}
+.lang{display:flex;background:#ffffff1a;border-radius:99px;padding:3px}
+.lang button{border:0;background:none;color:#f3efe6;font:800 13px Manrope,sans-serif;padding:6px 12px;min-height:34px;border-radius:99px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--lamp);color:var(--green2)}
+/* hero */
+.hero{position:relative;background:var(--green);color:#f3efe6;overflow:hidden}
+.scene{position:relative;aspect-ratio:4/3.1}
+.scene svg{position:absolute;inset:0;width:100%;height:100%}
+.htxt{position:relative;z-index:2;padding-block:36px 20px}
+.hero h1{font-size:clamp(34px,4.6vw,64px);max-width:9.5em}
+.hero h1 em{font-style:normal;color:var(--lamp)}
+.hero p{font-size:18px;opacity:.85;max-width:26em;margin:18px 0 28px}
+@media(min-width:880px){.hero{min-height:min(92svh,860px);display:flex;align-items:center}.scene{position:absolute;top:0;bottom:0;right:0;left:40%;aspect-ratio:auto}.htxt{width:100%;padding-block:80px}.htxt .in>div{max-width:min(46%,560px)}}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:99px;font-weight:800;text-decoration:none;border:2px solid currentColor;transition:transform .15s,box-shadow .15s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn.y{background:var(--lamp);color:var(--green2);border-color:var(--lamp);box-shadow:0 0 0 0 #ffcf5c66}
+.btn.y:hover{box-shadow:0 0 0 6px #ffcf5c33}
+.btn.g{background:var(--green);color:#f3efe6;border-color:var(--green)}
+.rating{display:flex;gap:18px 28px;flex-wrap:wrap;margin-top:30px;font-size:14px;opacity:.9}
+.rating b{display:block;font:800 22px Montserrat,sans-serif;color:var(--lamp)}
+/* ribbon */
+.ribbon{background:var(--lamp);color:var(--green2);overflow:hidden;white-space:nowrap;font:800 15px Montserrat,sans-serif;padding-block:14px}
+.ribbon .t{display:inline-flex;gap:40px;padding-right:40px;animation:mq 30s linear infinite}
+.ribbon span::after{content:"✦";margin-left:40px}
+@keyframes mq{to{transform:translateX(-100%)}}
+/* products */
+.sh{display:flex;justify-content:space-between;align-items:end;gap:16px 40px;flex-wrap:wrap;margin-bottom:clamp(28px,4vw,56px)}
+.sh h2{font-size:clamp(28px,3.8vw,48px);max-width:12em}
+.sh p{margin:0;color:var(--soft);max-width:30em;font-size:17px}
+.prod{display:grid;gap:clamp(20px,4vw,56px);align-items:center;margin-bottom:clamp(40px,6vw,88px)}
+@media(min-width:760px){.prod{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}.prod.r .art{order:2}}
+.art{border-radius:32px;aspect-ratio:5/4;display:grid;place-items:center;position:relative;overflow:hidden}
+.art svg{width:86%;height:86%}
+.art .num{position:absolute;left:24px;top:20px;font:800 15px Montserrat,sans-serif;opacity:.5}
+.info h3{font-size:clamp(26px,3vw,38px);margin-bottom:12px}
+.info>p{color:var(--soft);font-size:17px;margin:0 0 18px}
+.feat{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:10px}
+.feat li{display:flex;gap:12px;align-items:flex-start;font-weight:600}
+.feat li::before{content:"";flex:none;width:22px;height:22px;margin-top:2px;border-radius:50%;background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath d='M6 11.5l3.2 3L16 8' stroke='%23ffcf5c' stroke-width='2.4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E")}
+.buy{display:flex;align-items:center;gap:14px 22px;flex-wrap:wrap;padding-top:20px;border-top:1px solid var(--line)}
+.buy .pr{font:800 34px Montserrat,sans-serif;white-space:nowrap;display:flex;align-items:center;gap:10px}
+:root:not([data-theme=light]) .btn.g{background:var(--lamp);color:var(--green2);border-color:var(--lamp)}
+@media(prefers-color-scheme:light){:root:not([data-theme=dark]) .btn.g{background:var(--green);color:#f3efe6;border-color:var(--green)}}
+/* bundle */
+.bundle{background:var(--green);color:#f3efe6}
+.bundle .in{display:grid;gap:40px;align-items:center}
+@media(min-width:880px){.bundle .in{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.bundle h2{font-size:clamp(30px,4vw,52px)}
+.bundle h2 em{font-style:normal;color:var(--lamp)}
+.bundle p{opacity:.85;font-size:17px}
+.calc{background:#ffffff10;border:1px solid #ffffff22;border-radius:24px;padding:24px}
+.calc .row{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px dashed #ffffff30;font-weight:600}
+.calc .row span:last-child{white-space:nowrap;font-variant-numeric:tabular-nums}
+.calc .tot{display:flex;justify-content:space-between;align-items:end;gap:12px;padding-top:16px;flex-wrap:wrap}
+.calc .tot b{font:800 40px Montserrat,sans-serif;color:var(--lamp);white-space:nowrap}
+.calc s{opacity:.6}
+.save{display:inline-block;background:var(--apri);color:#3a1d10;border-radius:99px;padding:4px 14px;font-weight:800;margin-top:8px}
+.bundle .in{display:block}
+.bundle .sh p{color:#f3efe6;opacity:.8}
+.bgrid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.bc{background:#f3efe6;color:#16241c;border-radius:24px;padding:16px;display:flex;flex-direction:column;gap:12px;position:relative}
+.bc.top{outline:3px solid var(--lamp)}
+.bc .ribbon2{position:absolute;top:-12px;right:16px;background:var(--lamp);color:#0f261c;font-weight:800;font-size:13px;border-radius:99px;padding:3px 12px}
+.thumbs{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px}
+.thumbs img{width:100%;aspect-ratio:1;object-fit:contain;background:#fff;border-radius:14px;padding:6px}
+.bc h3{font-size:20px}
+.bc p{margin:0;color:#53625a;font-size:15px}
+.bc .pp{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-top:auto}
+.bc .pp b{font:800 30px Montserrat,sans-serif;white-space:nowrap}
+.bc .pp s{color:#8a948e;white-space:nowrap}
+.bc .pp .save{font-size:13px}
+.bc .btn{min-height:46px}
+.corp{margin-top:28px;display:flex;gap:16px 32px;align-items:center;justify-content:space-between;flex-wrap:wrap;border:1px solid #ffffff2a;border-radius:24px;padding:22px 24px}
+.corp h3{font-size:20px;margin-bottom:6px;color:var(--lamp)}
+.corp p{margin:0;opacity:.85;max-width:40em}
+.art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.art.w img{object-fit:contain;padding:6%;background:#fff}
+/* delivery */
+.route{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));position:relative}
+.stop{position:relative;padding-top:64px}
+.stop .dot{position:absolute;top:0;left:0;width:48px;height:48px;border-radius:50%;background:var(--green);color:var(--lamp);display:grid;place-items:center;font:800 18px Montserrat,sans-serif;z-index:1}
+.stop::before{content:"";position:absolute;top:23px;left:48px;right:-18px;border-top:3px dashed var(--line)}
+.stop:last-child::before{display:none}
+.stop h3{font-size:20px;margin-bottom:8px}
+.stop p{margin:0;color:var(--soft)}
+.stop strong{color:var(--ink)}
+/* contact */
+.contact{background:var(--apri)}
+.contact .in{display:grid;gap:32px;align-items:center}
+@media(min-width:880px){.contact .in{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}}
+.contact h2{font-size:clamp(28px,3.6vw,46px)}
+.big{display:block;font:800 clamp(40px,7vw,84px)/1 Montserrat,sans-serif;text-decoration:none;margin:18px 0 10px;letter-spacing:-.03em;white-space:nowrap}
+.ways{display:grid;gap:12px}
+.way{display:flex;align-items:center;gap:16px;background:var(--card);border-radius:20px;padding:16px 20px;text-decoration:none;transition:transform .15s}
+.way:hover{transform:translateX(4px)}
+.way svg{width:44px;height:44px;flex:none}
+.way b{display:block;font-size:18px}
+.way small{color:var(--soft);font-size:14px}
+footer{background:var(--green2);color:#f3efe6;font-size:14px;padding-block:28px}
+footer .in{display:flex;gap:12px 24px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+.note{background:var(--warn);color:var(--warnInk);font-size:13px;padding-block:8px}
+.navcart{position:relative;background:none;border:0;color:#f3efe6;min-width:44px;min-height:44px;display:grid;place-items:center;cursor:pointer}
+.navcart .cc{position:absolute;top:2px;right:0;background:var(--lamp);color:var(--green2);font:800 11px Manrope,sans-serif;border-radius:99px;min-width:18px;height:18px;display:grid;place-items:center;padding:0 4px}
+.mbar .cc{background:var(--green2);color:var(--lamp);border-radius:99px;padding:0 8px;font-size:13px}
+button.btn{font:inherit;font-weight:800;cursor:pointer}
+.btn.added{background:var(--lamp);color:var(--green2);border-color:var(--lamp)}
+.scrim{position:fixed;inset:0;background:#0008;z-index:20}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);z-index:21;background:var(--bg);color:var(--ink);overflow-y:auto;padding:calc(16px + env(safe-area-inset-top,0px)) max(20px,env(safe-area-inset-right,0px)) calc(24px + env(safe-area-inset-bottom,0px)) 20px;box-shadow:-8px 0 30px #0003}
+.dh{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.dh h3{font-size:22px}
+.x{border:0;background:var(--line);color:var(--ink);width:44px;height:44px;border-radius:50%;font-size:26px;cursor:pointer}
+.ln{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.ln img{width:56px;height:56px;object-fit:cover;border-radius:12px;background:#fff}
+.ln b{display:block;font-size:15px;line-height:1.3}
+.ln small{color:var(--soft)}
+.qty{display:flex;align-items:center;gap:6px}
+.qty button{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:18px;cursor:pointer}
+.qty span{min-width:20px;text-align:center;font-weight:800}
+.empty{color:var(--soft);padding:24px 0}
+.sum{margin:14px 0 6px;display:grid;gap:4px}
+.sum div{display:flex;justify-content:space-between;gap:12px}
+.sum .t{font:800 22px Montserrat,sans-serif;padding-top:6px;border-top:1px solid var(--line);margin-top:4px}
+#of label{display:block;font-weight:700;font-size:14px;margin:12px 0 4px}
+#of input:not([type=radio]),#of textarea{width:100%;font:16px Manrope,sans-serif;padding:12px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
+#of input:focus,#of textarea:focus{outline:2px solid var(--lamp);border-color:transparent}
+.pay{display:flex;gap:8px;flex-wrap:wrap}
+.pay label{display:flex!important;align-items:center;gap:6px;margin:0!important;border:1.5px solid var(--line);border-radius:99px;padding:8px 14px;cursor:pointer;background:var(--card)}
+.pay label:has(input:checked){border-color:var(--green);background:var(--sage)}
+#of .btn{margin-top:18px}
+.err{color:#c0392b;font-weight:700;font-size:14px}
+.ok{font-weight:600}
+.otext{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;font:14px/1.5 Manrope,sans-serif}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.row2 .btn{background:none;color:var(--ink);padding:0 10px;min-height:48px;font-size:14px}
+.hint{color:var(--soft);font-size:14px}
+.linkb{border:0;background:none;color:var(--soft);font:700 14px Manrope,sans-serif;margin-top:12px;cursor:pointer;min-height:44px}
+.toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--green2);color:#f3efe6;padding:10px 18px;border-radius:99px;font-weight:700;z-index:30}
+.soc{display:grid;place-items:center;width:40px;height:40px}
+.soc svg{width:30px;height:30px}
+.heros{display:flex;gap:10px 20px;flex-wrap:wrap;margin-top:20px}
+.heros a{display:flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;color:#f3efe6;min-height:44px}
+.heros svg{width:30px;height:30px}
+#of .consent{display:flex;gap:10px;align-items:flex-start;font-weight:600;font-size:14px;margin-top:16px}
+#of .consent input{width:20px;height:20px;flex:none;margin-top:1px;accent-color:#173528}
+.mbar{display:none}
+@media(max-width:700px){.links{display:none}.soc{display:none}.mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:9;gap:10px;padding:10px max(16px,env(safe-area-inset-left,0px)) calc(10px + env(safe-area-inset-bottom,0px));background:var(--green2)}.mbar .btn{flex:1;min-height:48px;padding:0 12px}footer{padding-bottom:96px}}
+@media(prefers-reduced-motion:no-preference){.glow{animation:gl 4s ease-in-out infinite}@keyframes gl{50%{opacity:.75}}.tw{animation:tw 3s ease-in-out infinite}@keyframes tw{50%{opacity:.2}}}
+@media(prefers-reduced-motion:reduce){.ribbon .t{animation:none}}
+</style>
+
+<div class="note gut"><div class="in"><span class="mn">Урьдчилсан хувилбар: <span class="guess">таамаг</span> гэсэн мэдээллийг шалгаж засна уу.</span><span class="en">Preview: items marked <span class="guess">guess</span> are placeholders to confirm.</span></div></div>
+
+<nav class="gut">
+  <div class="in">
+    <a class="logo" href="#top"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="16" fill="#ffcf5c"/><rect x="6" y="15" width="20" height="3.5" rx="1.5" fill="#173528"/><rect x="8.5" y="18" width="2.5" height="8" fill="#173528"/><rect x="21" y="18" width="2.5" height="8" fill="#173528"/><path d="M16 5c3.5 2 4 5.5 0 8.5-4-3-3.5-6.5 0-8.5z" fill="#173528"/></svg>Cozy Desk</a>
+    <div class="links">
+      <a href="#products"><span class="mn">Бараа</span><span class="en">Shop</span></a>
+      <a href="#bundle"><span class="mn">Бэлгийн багц</span><span class="en">Gift bundle</span></a>
+      <a href="#delivery"><span class="mn">Хүргэлт</span><span class="en">Delivery</span></a>
+      <a href="#contact"><span class="mn">Холбогдох</span><span class="en">Contact</span></a>
+    </div>
+    <a class="soc" href="https://www.facebook.com/profile.php?id=61596954023800" aria-label="Facebook"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="22" fill="#1877f2"/><path d="M24 35V24h3.6l.6-4.3H24v-2.7c0-1.2.4-2.1 2.1-2.1h2.2v-3.8c-.4 0-1.7-.2-3.2-.2-3.2 0-5.3 1.9-5.3 5.5v3.3h-3.6V24h3.6v11z" fill="#fff"/></svg></a><a class="soc" href="https://www.instagram.com/cozy_desk_mn/" aria-label="Instagram"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="22" fill="#c13584"/><rect x="12" y="12" width="20" height="20" rx="6" fill="none" stroke="#fff" stroke-width="2.8"/><circle cx="22" cy="22" r="4.8" fill="none" stroke="#fff" stroke-width="2.8"/><circle cx="27.6" cy="16.4" r="1.6" fill="#fff"/></svg></a>
+    <button class="navcart" data-open aria-label="Cart"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M3 4h2.5l2.2 10.5h10.6L20.5 7H6.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9.5" cy="19" r="1.6" fill="currentColor"/><circle cx="17" cy="19" r="1.6" fill="currentColor"/></svg><span class="cc">0</span></button>
+    <div class="lang" role="group" aria-label="Language"><button id="b-mn" aria-pressed="true">МН</button><button id="b-en" aria-pressed="false">EN</button></div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="scene" aria-hidden="true">
+    <svg viewBox="360 0 1040 800" preserveAspectRatio="xMaxYMax meet">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1d33"/><stop offset="1" stop-color="#2a4a6b"/></linearGradient>
+        <radialGradient id="lg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffcf5c" stop-opacity=".55"/><stop offset="1" stop-color="#ffcf5c" stop-opacity="0"/></radialGradient>
+        <linearGradient id="cone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe7a3" stop-opacity=".55"/><stop offset="1" stop-color="#ffe7a3" stop-opacity="0"/></linearGradient>
+        <linearGradient id="wd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d79a62"/><stop offset="1" stop-color="#b57844"/></linearGradient>
+        <pattern id="hex" width="14" height="12" patternUnits="userSpaceOnUse"><path d="M3.5 0h7l3.5 6-3.5 6h-7L0 6z" fill="none" stroke="#2c7fa3" stroke-width="1.3" opacity=".7"/></pattern>
+        <pattern id="rug" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 12h24M12 0v24" stroke="#ffffff14" stroke-width="2"/></pattern>
+      </defs>
+      <rect width="1400" height="800" fill="#173528"/>
+      <!-- window -->
+      <g>
+        <rect x="760" y="70" width="380" height="290" rx="14" fill="url(#sky)"/>
+        <g fill="#fff" id="stars"></g>
+        <circle cx="1070" cy="128" r="26" fill="#fff4cf"/><circle cx="1082" cy="120" r="22" fill="#1a3352"/>
+        <path d="M760 300 L840 250 L900 270 L980 215 L1050 255 L1100 238 L1140 262 V360 H760z" fill="#183049"/>
+        <path d="M760 330 L820 300 L880 318 L960 285 L1040 312 L1140 290 V360 H760z" fill="#10243a"/>
+        <g fill="#ffcf5c" id="city"></g>
+        <rect x="760" y="70" width="380" height="290" rx="14" fill="none" stroke="#0f261c" stroke-width="16"/>
+        <line x1="950" y1="70" x2="950" y2="360" stroke="#0f261c" stroke-width="10"/>
+        <rect x="740" y="356" width="420" height="16" rx="6" fill="#0f261c"/>
+      </g>
+      <!-- string lights -->
+      <path d="M560 40 Q860 120 1360 30" stroke="#0f261c" stroke-width="3" fill="none"/>
+      <g id="bulbs"></g>
+      <!-- rug -->
+      <ellipse cx="900" cy="760" rx="520" ry="56" fill="#0f261c"/>
+      <!-- lamp glow -->
+      <circle class="glow" cx="700" cy="420" r="300" fill="url(#lg)"/>
+      <!-- desk -->
+      <rect x="560" y="470" width="820" height="28" rx="8" fill="url(#wd)"/>
+      <rect x="560" y="494" width="820" height="10" fill="#8d5a32"/>
+      <rect x="590" y="504" width="22" height="250" fill="#8d5a32"/><rect x="1330" y="504" width="22" height="250" fill="#8d5a32"/>
+      <!-- foot hammock -->
+      <line x1="830" y1="504" x2="860" y2="640" stroke="#e9dcc9" stroke-width="4"/><line x1="1130" y1="504" x2="1100" y2="640" stroke="#e9dcc9" stroke-width="4"/>
+      <path d="M852 632q128 70 256 0l-6 20q-122 62-244 0z" fill="#f4a37c"/>
+      <path d="M852 632q128 70 256 0" stroke="#d67f58" stroke-width="3" fill="none"/>
+      <path d="M900 640c16-30 52-30 68-10l40 4c16 3 16 20 0 22l-98 0c-12 0-14-8-10-16z" fill="#f2c4a8"/>
+      <path d="M990 652c14-26 46-26 60-8l32 4c14 3 14 18 0 20l-84 0c-10 0-12-8-8-16z" fill="#e8b393"/>
+      <!-- laptop -->
+      <path d="M760 470 L780 360 H960 L944 470z" fill="#2b3a33"/><path d="M790 370 H950 L936 460 H776z" fill="#ffcf5c" opacity=".9"/>
+      <rect x="770" y="388" width="110" height="8" rx="4" fill="#173528" opacity=".6"/><rect x="770" y="404" width="80" height="8" rx="4" fill="#173528" opacity=".4"/>
+      <rect x="730" y="466" width="260" height="8" rx="4" fill="#c3ccc6"/>
+      <!-- lamp -->
+      <path d="M700 470h70l-35-12z" fill="#0f261c"/>
+      <line x1="735" y1="462" x2="700" y2="340" stroke="#0f261c" stroke-width="9" stroke-linecap="round"/>
+      <line x1="700" y1="340" x2="640" y2="292" stroke="#0f261c" stroke-width="9" stroke-linecap="round"/>
+      <path d="M600 280 l60 -20 30 50 -60 26z" fill="#f4a37c"/>
+      <path d="M630 336 L700 470 H560z" fill="url(#cone)"/>
+      <!-- zen garden -->
+      <rect x="1010" y="440" width="230" height="32" rx="7" fill="#c9ad7a"/><rect x="1018" y="445" width="214" height="20" rx="4" fill="#f2e1bd"/>
+      <path d="M1024 452q35-6 70 0t70 0t66 0M1024 459q35-6 70 0t70 0t66 0" stroke="#d1b886" stroke-width="2" fill="none"/>
+      <ellipse cx="1074" cy="452" rx="13" ry="9" fill="#7b7672"/><ellipse cx="1096" cy="458" rx="8" ry="6" fill="#a19b94"/><ellipse cx="1190" cy="453" rx="11" ry="8" fill="#5f5a56"/>
+      <line x1="1150" y1="462" x2="1178" y2="414" stroke="#8d5a32" stroke-width="4"/>
+      <!-- mug + plant -->
+      <rect x="1260" y="432" width="40" height="38" rx="7" fill="#f3efe6"/><path d="M1300 442a11 11 0 010 20" stroke="#f3efe6" stroke-width="6" fill="none"/>
+      <path d="M1270 424q6-14 0-26M1286 424q6-14 0-26" stroke="#ffffff55" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M1320 470l-8-40h44l-8 40z" fill="#f4a37c"/>
+      <path d="M1334 430c-30-26-26-64 0-76 26 12 30 50 0 76z" fill="#7fa36b"/><path d="M1334 430c-12-34 12-58 38-54-2 26-18 46-38 54z" fill="#5c8350"/><path d="M1334 430c12-32-8-56-36-54 2 26 16 46 36 54z" fill="#9dc287"/>
+      <!-- chair -->
+      <rect x="380" y="290" width="30" height="230" rx="12" fill="#0b1d14"/>
+      <rect x="380" y="512" width="220" height="26" rx="10" fill="#0b1d14"/>
+      <rect x="480" y="538" width="18" height="140" fill="#0b1d14"/><path d="M420 712l69-34 69 34" stroke="#0b1d14" stroke-width="12" fill="none" stroke-linecap="round"/>
+      <circle cx="420" cy="716" r="10" fill="#0b1d14"/><circle cx="558" cy="716" r="10" fill="#0b1d14"/>
+      <rect x="396" y="486" width="196" height="30" rx="13" fill="#8fd0e6"/><rect x="396" y="486" width="196" height="30" rx="13" fill="url(#hex)"/>
+      <rect x="402" y="488" width="184" height="6" rx="3" fill="#fff" opacity=".35"/>
+      <!-- gifts -->
+      <g transform="translate(1180 640)"><rect x="0" y="20" width="110" height="86" rx="6" fill="#f4a37c"/><rect x="-8" y="4" width="126" height="22" rx="6" fill="#f8bf9f"/><rect x="47" y="4" width="16" height="102" fill="#ffcf5c"/><path d="M55 4c-28-32-50-8-22 0zM55 4c28-32 50-8 22 0z" fill="#ffcf5c"/></g>
+      <g transform="translate(1100 690)"><rect x="0" y="12" width="76" height="56" rx="5" fill="#9dc287"/><rect x="-6" y="0" width="88" height="16" rx="5" fill="#b9d6a6"/><rect x="32" y="0" width="12" height="68" fill="#f3efe6"/></g>
+    </svg>
+  </div>
+  <div class="htxt gut"><div class="in"><div>
+    <h1><span class="mn">Ширээгээ <em>тухтай</em> булан болго</span><span class="en">Turn your desk into a <em>cozy</em> corner</span></h1>
+    <p><span class="mn">Хөлийн гамак, гель суудал, зэн цэцэрлэг. Өдөржин суудаг хүнд зориулсан жижиг тансаг зүйлс, Улаанбаатарт хүргэлттэй.</span><span class="en">Foot hammocks, gel cushions and zen gardens. Small comforts for long days at the desk, delivered in Ulaanbaatar.</span></p>
+    <div class="btns">
+      <a class="btn y" href="#products"><span class="mn">Бараа үзэх</span><span class="en">Shop now</span></a>
+      <a class="btn" href="#bundle" style="color:#f3efe6"><span class="mn">Бэлгийн багц</span><span class="en">Gift bundle</span></a>
+    </div>
+    <div class="heros"><a href="https://www.facebook.com/profile.php?id=61596954023800"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="22" fill="#1877f2"/><path d="M24 35V24h3.6l.6-4.3H24v-2.7c0-1.2.4-2.1 2.1-2.1h2.2v-3.8c-.4 0-1.7-.2-3.2-.2-3.2 0-5.3 1.9-5.3 5.5v3.3h-3.6V24h3.6v11z" fill="#fff"/></svg>Facebook</a><a href="https://www.instagram.com/cozy_desk_mn/"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="22" fill="#c13584"/><rect x="12" y="12" width="20" height="20" rx="6" fill="none" stroke="#fff" stroke-width="2.8"/><circle cx="22" cy="22" r="4.8" fill="none" stroke="#fff" stroke-width="2.8"/><circle cx="27.6" cy="16.4" r="1.6" fill="#fff"/></svg>@cozy_desk_mn</a></div>
+    <div class="rating">
+      <span><b>5,000₮</b><span class="mn">УБ хүргэлт</span><span class="en">UB delivery</span></span>
+      <span><b>3+3</b><span class="mn">бараа, бэлгийн багц</span><span class="en">products and gift sets</span></span>
+      <span><b>Messenger</b><span class="mn">шууд захиалга</span><span class="en">easy ordering</span></span>
+    </div>
+  </div></div></div>
+</header>
+
+<div class="ribbon" aria-hidden="true"><div class="t" id="rb"></div><div class="t" id="rb2"></div></div>
+
+<section class="band gut" id="products">
+  <div class="in">
+    <div class="sh">
+      <h2><span class="mn">Ажлын өдрөө хөнгөн болгох зүйлс</span><span class="en">Things that make long workdays lighter</span></h2>
+      <p><span class="mn">Үнэ төгрөгөөр. Сагсандаа нэмээд захиалгаа Messenger-ээр илгээнэ.</span><span class="en">Prices in tögrög. Add to cart, then send your order on Messenger.</span></p>
+    </div>
+    <div id="list"></div>
+  </div>
+</section>
+
+<section class="bundle band gut" id="bundle">
+  <div class="in">
+    <div class="sh" style="margin-bottom:36px">
+      <h2><span class="mn">Шинэ жилийн <em>бэлгийн багц</em></span><span class="en">New Year <em>gift bundles</em></span></h2>
+      <p><span class="mn">Хамт олон, найз, гэр бүлдээ. Багцаар авбал хямд.</span><span class="en">For coworkers, friends and family. Cheaper as a set.</span></p>
+    </div>
+    <div class="bgrid" id="bundles"></div>
+    <div class="corp"><div><h3><span class="mn">Байгууллагуудад</span><span class="en">For companies</span></h3><p><span class="mn">10+ ширхэг авбал тусгай үнэ. Зэн цэцэрлэг, гамак, гель дэвсгэр. УБ дотор оффис руу хүргэнэ.</span><span class="en">Special price on 10+ pieces of any product. Delivered to your office in Ulaanbaatar.</span></p></div><a class="btn y" href="https://m.me/61596954023800"><span class="mn">Үнийн санал авах</span><span class="en">Get a quote</span></a></div>
+  </div>
+</section>
+
+<section class="band gut" id="delivery">
+  <div class="in">
+    <div class="sh">
+      <h2><span class="mn">Захиалгаас үүдэнд хүртэл</span><span class="en">From order to your door</span></h2>
+      <p><span class="mn">Дансаар эсвэл бэлнээр төлнө</span><span class="en">Pay by bank transfer or cash</span></p>
+    </div>
+    <div class="route">
+      <div class="stop"><div class="dot">1</div><h3><span class="mn">Бичих</span><span class="en">Message us</span></h3><p><span class="mn">Messenger, Instagram эсвэл <strong>8818-7689</strong> дугаарт залгана.</span><span class="en">On Messenger, Instagram, or call <strong>8818-7689</strong>.</span></p></div>
+      <div class="stop"><div class="dot">2</div><h3><span class="mn">Төлөх</span><span class="en">Pay</span></h3><p><span class="mn">Дансаар шилжүүлэх эсвэл хүргэлтээр бэлнээр.</span><span class="en">Bank transfer, or cash on delivery.</span></p></div>
+      <div class="stop"><div class="dot">3</div><h3><span class="mn">Хүлээн авах</span><span class="en">Receive</span></h3><p><span class="mn">УБ дотор хүргэлт <strong>5,000₮</strong>. Байгууллагын захиалгыг оффис руу хүргэнэ.</span><span class="en">Delivery in Ulaanbaatar for <strong>5,000₮</strong>. Company orders delivered to your office.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact band gut" id="contact">
+  <div class="in">
+    <div>
+      <h2><span class="mn">Асуух зүйл байвал залгаарай</span><span class="en">Questions? Just call</span></h2>
+      <a class="big" href="tel:88187689">8818-7689</a>
+      <p style="margin:0;font-size:17px;color:var(--soft)"><span class="mn">Өөрийн хүссэнээр бэлгийн багц бүрдүүлж өгнө.</span><span class="en">We can put together a custom gift bundle for you.</span></p>
+    </div>
+    <div class="ways">
+      <a class="way" href="https://www.facebook.com/profile.php?id=61596954023800"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="22" fill="#1877f2"/><path d="M24 35V24h3.6l.6-4.3H24v-2.7c0-1.2.4-2.1 2.1-2.1h2.2v-3.8c-.4 0-1.7-.2-3.2-.2-3.2 0-5.3 1.9-5.3 5.5v3.3h-3.6V24h3.6v11z" fill="#fff"/></svg><span><b>Facebook</b><small>Cozy Desk MN</small></span></a>
+      <a class="way" href="https://m.me/61596954023800"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="22" fill="#0a7cff"/><path d="M22 10c-7 0-12 5-12 11 0 3.5 1.6 6.4 4 8.2V34l4.4-2.4c1.2.3 2.4.5 3.6.5 7 0 12-5 12-11S29 10 22 10zm1.3 14.6l-3-3.2-6 3.2 6.6-7 3.1 3.2 5.9-3.2z" fill="#fff"/></svg><span><b>Messenger</b><small>Cozy Desk MN</small></span></a>
+      <a class="way" href="https://www.instagram.com/cozy_desk_mn/"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="22" fill="#c13584"/><rect x="12" y="12" width="20" height="20" rx="6" fill="none" stroke="#fff" stroke-width="2.8"/><circle cx="22" cy="22" r="4.8" fill="none" stroke="#fff" stroke-width="2.8"/><circle cx="27.6" cy="16.4" r="1.6" fill="#fff"/></svg><span><b>Instagram</b><small>@cozy_desk_mn</small></span></a>
+      <a class="way" href="tel:88187689"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="22" fill="#173528"/><path d="M15 12h5l2.4 6-3 1.8a13 13 0 006 6l1.8-3 6 2.4v5c0 1.2-1 2.4-2.4 2.4C21 32.6 12 23.6 12.6 14.4c0-1.2 1.2-2.4 2.4-2.4z" fill="#ffcf5c"/></svg><span><b>8818-7689</b><small><span class="mn">Утас</span><span class="en">Phone</span></small></span></a>
+    </div>
+  </div>
+</section>
+
+<footer class="gut"><div class="in"><b style="font-family:Montserrat">Cozy Desk MN</b><span><span class="mn">Улаанбаатар, Монгол</span><span class="en">Ulaanbaatar, Mongolia</span> · 8818-7689</span><span><a href="privacy.html"><span class="mn">Нууцлалын бодлого</span><span class="en">Privacy policy</span></a> · <a href="https://www.facebook.com/profile.php?id=61596954023800">Facebook</a> · <a href="https://www.instagram.com/cozy_desk_mn/">Instagram</a> · © 2026</span></div></footer>
+
+<div class="mbar"><button class="btn y" data-open><span class="mn">Сагс</span><span class="en">Cart</span>&nbsp;<span class="cc">0</span></button><a class="btn" style="color:#f3efe6" href="tel:88187689"><span class="mn">Залгах</span><span class="en">Call</span></a></div>
+
+
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" hidden aria-label="Cart">
+  <div class="dh"><h3><span class="mn">Таны сагс</span><span class="en">Your cart</span></h3><button class="x" id="close" aria-label="Close">×</button></div>
+  <div id="step1">
+    <div id="lines"></div>
+    <div class="empty" id="empty"><span class="mn">Сагс хоосон байна. Бараа сонгоод «Сагсанд нэмэх» дарна уу.</span><span class="en">Your cart is empty. Pick a product and tap Add to cart.</span></div>
+    <form id="of" novalidate>
+      <div class="sum" id="sum"></div>
+      <label for="o-name"><span class="mn">Нэр</span><span class="en">Name</span> *</label><input id="o-name" required autocomplete="name">
+      <label for="o-phone"><span class="mn">Утас</span><span class="en">Phone</span> *</label><input id="o-phone" required inputmode="tel" autocomplete="tel" placeholder="9911 2233">
+      <label for="o-addr"><span class="mn">Хүргэлтийн хаяг</span><span class="en">Delivery address</span> *</label><textarea id="o-addr" required rows="2" placeholder="Дүүрэг, хороо, байр, тоот"></textarea>
+      <label><span class="mn">Төлбөр</span><span class="en">Payment</span></label>
+      <div class="pay"><label><input type="radio" name="pay" value="Дансаар" checked> <span class="mn">Дансаар</span><span class="en">Bank transfer</span></label><label><input type="radio" name="pay" value="Бэлнээр"> <span class="mn">Бэлнээр</span><span class="en">Cash</span></label></div>
+      <label for="o-note"><span class="mn">Нэмэлт тэмдэглэл</span><span class="en">Note</span></label><input id="o-note" placeholder="">
+      <label class="consent"><input type="checkbox" id="o-ok"> <span><span class="mn">Нэр, утас, хаягаа зөвхөн захиалга хүргэхэд ашиглахыг зөвшөөрч байна. <a href="privacy.html">Нууцлалын бодлого</a></span><span class="en">I agree my name, phone and address are used only to deliver my order. <a href="privacy.html">Privacy policy</a></span></span></label>
+      <p class="err" id="err" hidden><span class="mn">Нэр, утас, хаягаа бөглөж, зөвшөөрлийн хайрцгийг чагтална уу.</span><span class="en">Please fill in name, phone and address, and tick the consent box.</span></p>
+      <button class="btn y" type="submit" style="width:100%"><span class="mn">Захиалга баталгаажуулах</span><span class="en">Confirm order</span></button>
+    </form>
+  </div>
+  <div id="step2" hidden>
+    <p class="ok"><span class="mn">Бараг боллоо! Захиалгаа доорх товчоор бидэнд илгээгээрэй. Бид холбогдож төлбөрийн мэдээлэл өгнө.</span><span class="en">Almost done! Send your order to us with the button below. We'll reply with payment details.</span></p>
+    <pre class="otext" id="otext"></pre>
+    <a class="btn y" id="sendm" style="width:100%" href="https://m.me/61596954023800"><span class="mn">Messenger-ээр илгээх</span><span class="en">Send on Messenger</span></a>
+    <div class="row2"><button class="btn" id="copy" type="button"><span class="mn">Хуулах</span><span class="en">Copy</span></button><a class="btn" href="tel:88187689"><span class="mn">Залгах</span><span class="en">Call</span> 8818-7689</a></div>
+    <p class="hint" id="copied" hidden><span class="mn">Хуулсан. Messenger-т буулгаад илгээнэ үү.</span><span class="en">Copied. Paste it into Messenger and send.</span></p>
+    <button class="linkb" id="back" type="button"><span class="mn">← Буцах</span><span class="en">← Back</span></button>
+  </div>
+</aside>
+<script>
+{
+const MSG='https://m.me/61596954023800';
+const ns='http://www.w3.org/2000/svg';
+let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+const st=document.getElementById('stars');let sh='';
+for(let i=0;i<34;i++){const x=770+rnd()*360,y=80+rnd()*150,r=.8+rnd()*1.8;sh+=`<circle class="${i%4?'':'tw'}" style="animation-delay:${(rnd()*3).toFixed(1)}s" cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${r.toFixed(1)}"/>`}
+st.innerHTML=sh;
+let ch='';for(let i=0;i<40;i++){ch+=`<rect x="${(770+rnd()*360).toFixed(0)}" y="${(320+rnd()*34).toFixed(0)}" width="3" height="3" opacity="${(.4+rnd()*.6).toFixed(2)}"/>`}
+document.getElementById('city').innerHTML=ch;
+let bh='';const cols=['#ffcf5c','#f4a37c','#9dc287','#ffe7a3'];
+for(let i=0;i<14;i++){const t=i/13,x=560+800*t,y=(1-t)*(1-t)*40+2*(1-t)*t*120+t*t*30;bh+=`<circle cx="${x}" cy="${y+10}" r="16" fill="${cols[i%4]}" opacity=".18"/><circle cx="${x}" cy="${y+10}" r="6" fill="${cols[i%4]}"/>`}
+document.getElementById('bulbs').innerHTML=bh;
+const items=[
+{img:'img/hammock.jpg',bg:'var(--apri)',mn:'Ширээний доорх хөлийн гамак',en:'Under-desk foot hammock',dmn:'Ширээний доор зүүгээд хөлөө чөлөөтэй тавина. Удаан суухад өвдөг, нуруу ядрахгүй.',den:'Hooks under your desk so your feet can rest. Easier on knees and back on long days.',fmn:['Өндрийг нь тохируулдаг','Ширээнд дэгээгээр зүүнэ, өрөмдөхгүй','Бат бөх даавуу, модон тулгуур','Ажиллах ба амрах 2 байрлал'],fen:['Adjustable height','Hooks onto the desk, no drilling','Strong fabric, wooden bar','Two positions: work and rest'],p:39000},
+{img:'img/cushion.jpg',w:1,bg:'var(--sage)',mn:'Гель суудлын дэвсгэр',en:'Gel seat cushion',dmn:'Зөгийн сархинаган гель дэвсгэр даралтыг жигд тарааж, удаан суухад тухтай, сэрүүн байлгана.',den:'Honeycomb gel spreads pressure evenly so long sitting stays comfortable and cool.',fmn:['Даралтыг жигд тараана','Агаар нэвтэрдэг, халуу оргихгүй','Бүрээсийг угааж болно','Эвхэгддэг, зөөхөд амар'],fen:['Spreads pressure evenly','Breathable, stays cool','Washable cover','Folds up, easy to carry'],p:59000},
+{img:'img/zen.jpg',bg:'var(--sand)',mn:'Ширээний зэн цэцэрлэг',en:'Desk zen garden',dmn:'Иж бүрдлээрээ багцалсан. Ширээгээ тайван орон зай болгож, стрессээ тайлна.',den:'A complete set that turns your desk into a calm little space.',fmn:['Модон хүрээ, цагаан элс','Хулсан тармуур 3ш','Пагод, гүүр, дэнлүү','Сакура мод 2ш, хөвд, өнгөт чулуу'],fen:['Wooden frame, white sand','3 bamboo rakes','Pagoda, bridge and lantern','2 sakura trees, moss, coloured stones'],p:89000}
+];
+const bundles=[
+{mn:'Оффисын тав тух',en:'Office comfort',dmn:'Хөлийн гамак + Гель дэвсгэр',den:'Foot hammock + gel cushion',imgs:['img/hammock-white.jpg','img/cushion.jpg'],p:89000,was:98000},
+{mn:'Бүтэн иж бүрдэл',en:'The full set',dmn:'Зэн цэцэрлэг + Хөлийн гамак + Гель дэвсгэр',den:'Zen garden + foot hammock + gel cushion',imgs:['img/zen.jpg','img/hammock-white.jpg','img/cushion.jpg'],p:169000,was:187000,top:1},
+{mn:'2 гель дэвсгэр',en:'2 gel cushions',dmn:'Гэр + оффис, машин + сандал, хос бэлэг',den:'Home + office, car + chair, or a gift for two',imgs:['img/cushion.jpg','img/cushion.jpg'],p:110000,was:118000}
+];
+const f=n=>n.toLocaleString('en-US')+'₮';
+const g='<span class="guess"><span class="mn">таамаг үнэ</span><span class="en">guessed price</span></span>';
+document.getElementById('list').innerHTML=items.map((x,k)=>`<article class="prod${k%2?' r':''}"><div class="art${x.w?' w':''}" style="background:${x.bg}"><img src="${x.img}" alt="${x.en}" loading="lazy"><span class="num" style="z-index:1;background:#fffc;border-radius:99px;padding:2px 10px;opacity:1">0${k+1}</span></div><div class="info"><h3><span class="mn">${x.mn}</span><span class="en">${x.en}</span></h3><p><span class="mn">${x.dmn}</span><span class="en">${x.den}</span></p><ul class="feat">${x.fmn.map((m,j)=>`<li><span><span class="mn">${m}</span><span class="en">${x.fen[j]}</span></span></li>`).join('')}</ul><div class="buy"><span class="pr">${f(x.p)}</span><button class="btn g" data-add="p${k}"><span class="mn">Сагсанд нэмэх</span><span class="en">Add to cart</span></button></div></div></article>`).join('');
+document.getElementById('bundles').innerHTML=bundles.map((x,k)=>`<article class="bc${x.top?' top':''}">${x.top?'<span class="ribbon2"><span class="mn">Хамгийн их хэмнэлт</span><span class="en">Best value</span></span>':''}<div class="thumbs">${x.imgs.map(i=>`<img src="${i}" alt="" loading="lazy">`).join('')}</div><h3><span class="mn">${x.mn}</span><span class="en">${x.en}</span></h3><p><span class="mn">${x.dmn}</span><span class="en">${x.den}</span></p><div class="pp"><b>${f(x.p)}</b><s>${f(x.was)}</s><span class="save"><span class="mn">${f(x.was-x.p)} хэмнэнэ</span><span class="en">Save ${f(x.was-x.p)}</span></span></div><button class="btn g" data-add="b${k}"><span class="mn">Сагсанд нэмэх</span><span class="en">Add to cart</span></button></article>`).join('');
+const rib=[['Тухтай ширээ','Cozy desk'],['Хөлийн гамак','Foot hammock'],['Гель суудал','Gel cushion'],['Зэн цэцэрлэг','Zen garden'],['Бэлгийн багц','Gift bundle'],['УБ хүргэлт','UB delivery']];
+const rh=rib.map(r=>`<span><span class="mn">${r[0]}</span><span class="en">${r[1]}</span></span>`).join('');
+document.getElementById('rb').innerHTML=rh;document.getElementById('rb2').innerHTML=rh;
+const set=l=>{document.documentElement.lang=l;document.getElementById('b-mn').setAttribute('aria-pressed',l==='mn');document.getElementById('b-en').setAttribute('aria-pressed',l==='en');try{localStorage.setItem('lang',l)}catch(e){}};
+let saved='mn';try{saved=localStorage.getItem('lang')||'mn'}catch(e){}
+set(saved);
+document.getElementById('b-mn').onclick=()=>set('mn');
+document.getElementById('b-en').onclick=()=>set('en');
+
+const cat={};items.forEach((x,k)=>cat['p'+k]={mn:x.mn,en:x.en,p:x.p,img:x.img});bundles.forEach((x,k)=>cat['b'+k]={mn:x.mn+' (багц)',en:x.en+' (bundle)',p:x.p,img:x.imgs[0]});
+const DELIV=5000;let cart={};
+try{const c=JSON.parse(localStorage.getItem('cart')||'{}');for(const k in c)if(cat[k]&&c[k]>0)cart[k]=c[k]}catch(e){}
+const $=id=>document.getElementById(id);
+const L=()=>document.documentElement.lang==='en'?'en':'mn';
+const save=()=>{try{localStorage.setItem('cart',JSON.stringify(cart))}catch(e){}};
+const count=()=>Object.values(cart).reduce((a,b)=>a+b,0);
+const sub=()=>Object.keys(cart).reduce((a,k)=>a+cat[k].p*cart[k],0);
+const T=(mn,en)=>`<span class="mn">${mn}</span><span class="en">${en}</span>`;
+function render(){
+  document.querySelectorAll('.cc').forEach(e=>e.textContent=count());
+  const ks=Object.keys(cart);
+  $('empty').hidden=ks.length>0;$('of').hidden=!ks.length;
+  $('lines').innerHTML=ks.map(k=>`<div class="ln"><img src="${cat[k].img}" alt=""><div><b>${T(cat[k].mn,cat[k].en)}</b><small>${f(cat[k].p)}</small></div><div class="qty"><button type="button" data-q="${k}" data-d="-1" aria-label="-">−</button><span>${cart[k]}</span><button type="button" data-q="${k}" data-d="1" aria-label="+">+</button></div></div>`).join('');
+  $('sum').innerHTML=`<div>${T('Барааны үнэ','Items')}<span>${f(sub())}</span></div><div>${T('УБ хүргэлт','UB delivery')}<span>${f(DELIV)}</span></div><div class="t">${T('Нийт','Total')}<span>${f(sub()+DELIV)}</span></div>`;
+}
+function openCart(){$('drawer').hidden=false;$('scrim').hidden=false;$('step1').hidden=false;$('step2').hidden=true;render()}
+function closeCart(){$('drawer').hidden=true;$('scrim').hidden=true}
+function toast(t){const d=document.createElement('div');d.className='toast';d.textContent=t;document.body.appendChild(d);setTimeout(()=>d.remove(),1800)}
+document.addEventListener('click',e=>{
+  const a=e.target.closest('[data-add]');
+  if(a){const k=a.dataset.add;cart[k]=(cart[k]||0)+1;save();render();a.classList.add('added');setTimeout(()=>a.classList.remove('added'),700);toast(L()==='en'?'Added to cart':'Сагсанд нэмэгдлээ');return}
+  if(e.target.closest('[data-open]')){openCart();return}
+  const q=e.target.closest('[data-q]');
+  if(q){const k=q.dataset.q;cart[k]=(cart[k]||0)+Number(q.dataset.d);if(cart[k]<=0)delete cart[k];save();render()}
+});
+$('close').onclick=closeCart;$('scrim').onclick=closeCart;
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeCart()});
+$('back').onclick=()=>{$('step1').hidden=false;$('step2').hidden=true};
+let otext='';
+$('of').addEventListener('submit',e=>{
+  e.preventDefault();
+  const n=$('o-name').value.trim(),ph=$('o-phone').value.trim(),ad=$('o-addr').value.trim();
+  if(!n||!ph||!ad||!$('o-ok').checked){$('err').hidden=false;return}
+  $('err').hidden=true;
+  const pay=document.querySelector('input[name=pay]:checked').value,note=$('o-note').value.trim();
+  otext='Сайн байна уу! Cozy Desk MN-ээс захиалга өгье.\n\n'+Object.keys(cart).map(k=>`• ${cat[k].mn} × ${cart[k]} = ${f(cat[k].p*cart[k])}`).join('\n')+`\n\nБараа: ${f(sub())}\nХүргэлт: ${f(DELIV)}\nНийт: ${f(sub()+DELIV)}\n\nНэр: ${n}\nУтас: ${ph}\nХаяг: ${ad}\nТөлбөр: ${pay}`+(note?`\nТэмдэглэл: ${note}`:'');
+  $('otext').textContent=otext;
+  $('sendm').href=MSG+'?text='+encodeURIComponent(otext);
+  $('step1').hidden=true;$('step2').hidden=false;$('copied').hidden=true;
+  $('drawer').scrollTop=0;
+});
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(otext);$('copied').hidden=false}catch(e){const r=document.createRange();r.selectNodeContents($('otext'));const sl=getSelection();sl.removeAllRanges();sl.addRange(r)}};
+render();
+}
+</script>
+
+</body>
+</html>

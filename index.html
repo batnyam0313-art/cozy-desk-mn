@@ -187,7 +187,6 @@ button.btn{font:inherit;font-weight:800;cursor:pointer}
 @media(prefers-reduced-motion:reduce){.ribbon .t{animation:none}}
 </style>
 
-<div class="note gut"><div class="in"><span class="mn">Урьдчилсан хувилбар: <span class="guess">таамаг</span> гэсэн мэдээллийг шалгаж засна уу.</span><span class="en">Preview: items marked <span class="guess">guess</span> are placeholders to confirm.</span></div></div>
 
 <nav class="gut">
   <div class="in">
@@ -403,7 +402,7 @@ const bundles=[
 {mn:'2 гель дэвсгэр',en:'2 gel cushions',dmn:'Гэр + оффис, машин + сандал, хос бэлэг',den:'Home + office, car + chair, or a gift for two',imgs:['img/cushion.jpg','img/cushion.jpg'],p:110000,was:118000}
 ];
 const f=n=>n.toLocaleString('en-US')+'₮';
-const g='<span class="guess"><span class="mn">таамаг үнэ</span><span class="en">guessed price</span></span>';
+const g='';
 document.getElementById('list').innerHTML=items.map((x,k)=>`<article class="prod${k%2?' r':''}"><div class="art${x.w?' w':''}" style="background:${x.bg}"><img src="${x.img}" alt="${x.en}" loading="lazy"><span class="num" style="z-index:1;background:#fffc;border-radius:99px;padding:2px 10px;opacity:1">0${k+1}</span></div><div class="info"><h3><span class="mn">${x.mn}</span><span class="en">${x.en}</span></h3><p><span class="mn">${x.dmn}</span><span class="en">${x.den}</span></p><ul class="feat">${x.fmn.map((m,j)=>`<li><span><span class="mn">${m}</span><span class="en">${x.fen[j]}</span></span></li>`).join('')}</ul><div class="buy"><span class="pr">${f(x.p)}</span><button class="btn g" data-add="p${k}"><span class="mn">Сагсанд нэмэх</span><span class="en">Add to cart</span></button></div></div></article>`).join('');
 document.getElementById('bundles').innerHTML=bundles.map((x,k)=>`<article class="bc${x.top?' top':''}">${x.top?'<span class="ribbon2"><span class="mn">Хамгийн их хэмнэлт</span><span class="en">Best value</span></span>':''}<div class="thumbs">${x.imgs.map(i=>`<img src="${i}" alt="" loading="lazy">`).join('')}</div><h3><span class="mn">${x.mn}</span><span class="en">${x.en}</span></h3><p><span class="mn">${x.dmn}</span><span class="en">${x.den}</span></p><div class="pp"><b>${f(x.p)}</b><s>${f(x.was)}</s><span class="save"><span class="mn">${f(x.was-x.p)} хэмнэнэ</span><span class="en">Save ${f(x.was-x.p)}</span></span></div><button class="btn g" data-add="b${k}"><span class="mn">Сагсанд нэмэх</span><span class="en">Add to cart</span></button></article>`).join('');
 const rib=[['Тухтай ширээ','Cozy desk'],['Хөлийн гамак','Foot hammock'],['Гель суудал','Gel cushion'],['Зэн цэцэрлэг','Zen garden'],['Бэлгийн багц','Gift bundle'],['УБ хүргэлт','UB delivery']];
